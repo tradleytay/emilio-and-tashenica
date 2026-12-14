@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0c0c0b">
+  <meta name="description" content="A wedding story, remembered beautifully.">
+  <title>Our Forever — A Wedding Story</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="is-loading">
+  <div class="loader" id="loader" aria-label="Loading experience">
+    <div class="loader-mark" data-initials>E <i>&</i> T</div>
+    <div class="loader-line"><span></span></div>
+    <p>PREPARING A MEMORY</p>
+  </div>
+
+  <div class="grain" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="cursor" id="cursor" aria-hidden="true"><span>VIEW</span></div>
+
+  <section class="intro" id="intro" aria-label="Welcome">
+    <div class="intro-backdrop"></div>
+    <div class="intro-vignette"></div>
+    <div class="intro-content">
+      <p class="eyebrow intro-eyebrow">A DAY TO REMEMBER · A LOVE TO KEEP</p>
+      <h1 class="intro-title"><span class="line-mask"><span>Two souls.</span></span><span class="line-mask"><em>One forever.</em></span></h1>
+      <p class="intro-couple" data-couple>Emilio <i>&</i> Tashenica</p>
+      <button class="enter-link magnetic" id="enterExperience"><span>ENTER THEIR STORY</span><b>↗</b></button>
+      <p class="intro-date" data-wedding-date>05 DECEMBER 2026</p>
+    </div>
+    <div class="intro-corner intro-corner-left">A CELEBRATION OF LOVE</div>
+    <div class="intro-corner intro-corner-right">SCROLL IS A LOVE LANGUAGE</div>
+  </section>
+
+  <header class="header" id="header">
+    <a class="wordmark" href="#home" aria-label="Back to beginning"><span data-initials>A <i>&</i> J</span></a>
+    <div class="header-tools">
+      <span class="sound-status" id="soundStatus">SOUND OFF</span>
+      <button class="sound-button" id="soundToggle" aria-label="Toggle wedding music" aria-pressed="false"><span class="sound-bars"><i></i><i></i><i></i><i></i></span></button>
+      <button class="menu-button" id="menuToggle" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="menu-shade" id="menuShade"></div>
+  <nav class="menu" id="menu" aria-hidden="true">
+    <div class="menu-top"><span class="eyebrow">THE EXPERIENCE</span><button id="menuClose" aria-label="Close menu">×</button></div>
+    <a href="#home"><small>01</small><span>The beginning</span><i>↗</i></a>
+    <a href="#story"><small>02</small><span>Their story</span><i>↗</i></a>
+    <a href="#gallery"><small>03</small><span>The moments</span><i>↗</i></a>
+    <a href="#memories"><small>04</small><span>Memory wall</span><i>↗</i></a>
+    <a href="#forever"><small>05</small><span>Forever</span><i>↗</i></a>
+    <p class="menu-foot" data-couple>Emilio & Tashenica</p>
+  </nav>
+
+  <main id="experience">
+    <section class="hero" id="home">
+      <div class="hero-topline"><span class="eyebrow">THE WEDDING OF</span><span class="eyebrow" data-wedding-date>05 DECEMBER 2026</span></div>
+      <div class="hero-title-wrap">
+        <p class="hero-pretitle reveal-up">A BEAUTIFUL BEGINNING</p>
+        <h2 class="hero-title"><span class="line-mask"><span data-couple>Emilio <i>&</i> Tashenica</span></span></h2>
+      </div>
+      <div class="hero-image-wrap" data-parallax>
+        <div class="hero-image image-reveal"><img src="assets/images/hero.jpg" alt="Replace with the couple's main wedding photograph"></div>
+        <div class="hero-image-caption"><span>01 — THE BEGINNING</span><span>ONE DAY. A LIFETIME OF MEANING.</span></div>
+      </div>
+      <div class="hero-bottom"><span>MADE OF MOMENTS</span><span class="scroll-indicator"><i></i> SCROLL TO DISCOVER</span><span>EST. <b data-year>2026</b></span></div>
+    </section>
+
+    <section class="story section-pad" id="story">
+      <div class="section-heading reveal-up"><span class="section-number">01</span><span class="eyebrow">BEFORE THE FOREVER</span><span class="heading-rule"></span></div>
+      <div class="story-grid">
+        <div class="story-visual reveal-image"><div class="story-photo"><img src="assets/images/story.jpg" alt="Replace with a pre-wedding photograph"></div><span class="vertical-note">THE CHAPTER BEFORE THE VOWS</span><span class="photo-stamp">E + T<br>FOREVER</span></div>
+        <div class="story-copy">
+          <p class="eyebrow reveal-up">EVERY GREAT STORY HAS A BEGINNING</p>
+          <h2 class="display-title"><span class="line-mask"><span>Somehow,</span></span><span class="line-mask"><em>we found</em></span><span class="line-mask"><span>our way here.</span></span></h2>
+          <p class="body-copy reveal-up" data-story-copy>Two individual journeys, a thousand little moments, and one extraordinary decision. This is a celebration of the love that brought us here — and the beautiful life still waiting ahead.</p>
+          <p class="signature reveal-up">With all our love, always.</p>
+        </div>
+      </div>
+      <div class="story-foot"><span>THEIR STORY, IN THEIR WORDS</span><span>✳</span><span>CHAPTER 01 / 06</span></div>
+    </section>
+
+    <section class="interlude">
+      <div class="interlude-image"><img src="assets/images/interlude.jpg" alt="Replace with a favourite couple photograph"></div>
+      <div class="interlude-overlay"></div>
+      <p class="interlude-quote reveal-up">“And in that moment,<br><em>everything made sense.</em>”</p>
+      <span class="interlude-caption">A MOMENT, HELD FOREVER</span>
+    </section>
+
+    <section class="gallery-section section-pad" id="gallery">
+      <div class="section-heading reveal-up"><span class="section-number">02</span><span class="eyebrow">THE MOMENTS</span><span class="heading-rule"></span></div>
+      <div class="gallery-intro">
+        <h2 class="display-title reveal-up">A day, a feeling,<br><em>a thousand memories.</em></h2>
+        <p class="body-copy reveal-up">The little details. The happy tears. The embraces that lasted a little longer. Every frame holds a piece of the day.</p>
+      </div>
+      <div class="gallery-track" id="galleryTrack">
+        <button class="gallery-card gallery-card-large" data-gallery="0" aria-label="Open the preparation photo collection"><img src="assets/images/A(2).jpg" alt="The bride preparing with her flower girl"><span class="gallery-meta"><b>01</b><i>THE PREPARATION</i><em>↗</em></span></button>
+        <button class="gallery-card gallery-card-tall" data-gallery="1" aria-label="Open the arrival photo collection"><img src="assets/images/B(1).jpg" alt="The wedding car arriving at the venue"><span class="gallery-meta"><b>02</b><i>THE ARRIVAL</i><em>↗</em></span></button>
+        <button class="gallery-card" data-gallery="2" aria-label="Open the details photo collection"><img src="assets/images/A(53).jpg" alt="A close-up of the groom's watch"><span class="gallery-meta"><b>03</b><i>THE DETAILS</i><em>↗</em></span></button>
+        <button class="gallery-card gallery-card-large" data-gallery="3" aria-label="Open the promise photo collection"><img src="assets/images/C(3).jpg" alt="The bride and groom during their wedding vows"><span class="gallery-meta"><b>04</b><i>THE PROMISE</i><em>↗</em></span></button>
+        <button class="gallery-card gallery-card-tall" data-gallery="4" aria-label="Open the celebration photo collection"><img src="assets/images/D3(22).jpg" alt="The bride and groom dancing at the reception"><span class="gallery-meta"><b>05</b><i>THE CELEBRATION</i><em>↗</em></span></button>
+        <button class="gallery-card" data-gallery="5" aria-label="Open the favourite couple photo collection"><img src="assets/images/F(4).jpg" alt="A favourite portrait of the bride and groom"><span class="gallery-meta"><b>06</b><i>OUR FAVOURITE COUPLE</i><em>↗</em></span></button>
+      </div>
+      <div class="gallery-footer"><span>06 FRAMES · INFINITE MEMORIES</span><span>SELECT A FRAME TO EXPAND ↗</span></div>
+    </section>
+
+    <section class="memory-section section-pad" id="memories">
+      <div class="section-heading reveal-up"><span class="section-number">03</span><span class="eyebrow">THE MEMORY WALL</span><span class="heading-rule"></span></div>
+      <div class="memory-grid">
+        <div class="memory-intro"><h2 class="display-title reveal-up">Leave a little<br><em>love behind.</em></h2><p class="body-copy reveal-up">Were you part of the celebration? Leave the couple a note they can return to, long after the flowers have faded.</p>
+          <form class="memory-form reveal-up" id="memoryForm"><label for="guestName">YOUR NAME</label><input id="guestName" name="name" placeholder="Your name" maxlength="50" required><label for="guestMessage">YOUR MESSAGE</label><textarea id="guestMessage" name="message" placeholder="Write something lovely..." rows="3" maxlength="400" required></textarea><button class="submit-memory magnetic" type="submit"><span>LEAVE A MEMORY</span><b>↗</b></button><p class="form-note">DEMO MODE · MESSAGES ARE SAVED IN THIS BROWSER ONLY.</p></form>
+        </div>
+        <div class="memory-wall" id="memoryBoard" aria-live="polite">
+          <article class="memory-note"><span>A WISH FOR FOREVER</span><p>“May your love keep growing through every season. What a beautiful day to witness.”</p><small>— A FRIEND</small></article>
+          <article class="memory-note note-tilt"><span>FROM THE HEART</span><p>“More laughter, more adventures, and a lifetime of choosing each other.”</p><small>— SOMEONE WHO LOVES YOU</small></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="finale" id="forever">
+      <div class="finale-photo"><img src="assets/images/closing.jpg" alt="Replace with the couple's final portrait"></div>
+      <div class="finale-shade"></div>
+      <div class="finale-content">
+        <p class="eyebrow reveal-up">AND THE STORY CONTINUES</p>
+        <h2 class="finale-title"><span class="line-mask"><span>Here's to</span></span><span class="line-mask"><em>everything</em></span><span class="line-mask"><span>that comes next.</span></span></h2>
+        <p class="finale-names" data-couple>Emilio <i>&</i> Tashenica</p><p class="finale-date" data-wedding-date>05 DECEMBER 2026</p>
+        <button class="share-button magnetic" id="shareButton"><span>SHARE THIS LOVE STORY</span><b>↗</b></button>
+      </div>
+      <footer class="footer"><span>MADE WITH LOVE</span><span>THE BEGINNING OF FOREVER · <b data-year>2026</b></span><a href="#home">BACK TO THE BEGINNING ↑</a></footer>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Wedding photo collection" aria-hidden="true"><button class="lightbox-close" id="lightboxClose" aria-label="Close">×</button><button class="lightbox-prev" id="lightboxPrev" aria-label="Previous">←</button><img id="lightboxImage" src="" alt="Expanded wedding photograph"><button class="lightbox-next" id="lightboxNext" aria-label="Next">→</button><p id="lightboxCaption"></p></div>
+  <div class="toast" id="toast" role="status"></div>
+  <audio id="weddingAudio" src="assets/music/wedding-song.mpeg" loop preload="auto"></audio>
+  <script src="js/config.js"></script><script src="js/main.js"></script>
+</body>
+</html>
