@@ -5,6 +5,7 @@ window.WEDDING_CONFIG = {
   date: "05 DECEMBER 2026",
   year: "2026",
   story: "Two individual journeys, a thousand little moments, and one extraordinary decision. This is a celebration of the love that brought us here — and the beautiful life still waiting ahead.",
+  whatsappNumber: "27818118484",
   gallerySections: [
     {
       title: "THE PREPARATION",

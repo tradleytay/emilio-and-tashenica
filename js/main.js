@@ -135,20 +135,17 @@
   lightbox.addEventListener("touchstart",e=>touchStart=e.changedTouches[0].screenX,{passive:true});
   lightbox.addEventListener("touchend",e=>{const dx=e.changedTouches[0].screenX-touchStart;if(Math.abs(dx)>45)showImage(currentImage+(dx<0?1:-1))},{passive:true});
 
-  // Guestbook demo: local to this browser only. Connect a database for shared posts.
-  const key="our-forever-memory-wall";
-  const addMemory=(name,message,save=true)=>{
-    const card=document.createElement("article");card.className="memory-note";
-    const label=document.createElement("span");label.textContent="A MEMORY TO KEEP";
-    const quote=document.createElement("p");quote.textContent=`“${message}”`;
-    const author=document.createElement("small");author.textContent=`— ${name}`;
-    card.append(label,quote,author);$("#memoryBoard").prepend(card);
-    if(save){let list=[];try{list=JSON.parse(localStorage.getItem(key)||"[]")}catch{}list.unshift({name,message});localStorage.setItem(key,JSON.stringify(list.slice(0,30)))}
-  };
-  try{JSON.parse(localStorage.getItem(key)||"[]").forEach(m=>addMemory(m.name,m.message,false))}catch{}
+  // Send memory-wall submissions directly to the couple on WhatsApp.
   $("#memoryForm").addEventListener("submit",e=>{
     e.preventDefault();const name=$("#guestName").value.trim(),message=$("#guestMessage").value.trim();
-    if(!name||!message)return;addMemory(name,message);e.target.reset();toast("Your memory has been added on this device.");
+    if(!name||!message)return;
+    const number=(cfg.whatsappNumber||"").replace(/\D/g,"");
+    if(!number){toast("WhatsApp number is not configured.");return}
+    const text=`A memory for ${cfg.couple||"the couple"}\n\nFrom: ${name}\n\n${message}`;
+    const url=`https://wa.me/${number}?text=${encodeURIComponent(text)}`;
+    const whatsapp=window.open(url,"_blank");
+    if(whatsapp)whatsapp.opener=null;
+    else window.location.href=url;
   });
 
   // Native share on mobile, clipboard fallback elsewhere.
